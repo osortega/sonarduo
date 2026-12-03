@@ -1,20 +1,30 @@
 # Sonar Duo Privacy Policy
 
-_Last updated: November 26, 2026_
+_Last updated: December 3, 2026_
 
 Sonar Duo is a game for iPhone, made for iPhone Duo. This policy explains what happens to your information when you use it.
 
 ## The short version
 
-Sonar Duo does not collect, store or share any personal data with us or with anyone else. There are no accounts, no analytics, no ads and no servers.
+Sonar Duo does not collect or store any personal data, and doesn't share it with anyone except the player you choose to play. There are no accounts, no analytics and no ads. Online play passes game messages through a small matchmaking server that keeps nothing after the match.
 
 ## Your captain name
 
-You can type a captain name in the lobby. It's stored only on your device. When you search for nearby players, your name is shown to other Sonar Duo players near you, and it's sent directly to the one player you connect with. It never reaches us.
+You can type a captain name in the lobby. It's stored only on your device.
+
+- **Nearby play:** your name is shown to other Sonar Duo players near you, and sent directly to the one player you connect with.
+- **Online with a code:** your name is sent through the matchmaking server to the friend who joins your code.
+- **Online quick match:** strangers never see your name. The server gives each player a random nickname, such as "Sunny Otter", for that match.
 
 ## Nearby play
 
 Two-player games connect directly between two nearby devices using Apple's MultipeerConnectivity (Bluetooth or local Wi-Fi). That connection is encrypted by iOS. Only game moves are exchanged: where a torpedo was fired and whether it hit. Your fleet's positions stay on your device until a submarine is sunk.
+
+## Online play
+
+Online games go through a matchmaking server run by the developer on Microsoft Azure. It pairs two phones, by code or quick match, and passes their game messages along: where a torpedo was fired and whether it hit. Your fleet's positions stay on your device until a submarine is sunk. The connection is encrypted (TLS).
+
+The server keeps matches in memory only while they're being played, plus up to 90 seconds so a phone that briefly loses its connection can rejoin. It doesn't save names, messages or game history, and it has no accounts. Like any web server, its hosting provider may keep short-lived technical logs, such as connection times, for running and protecting the service.
 
 ## Permissions
 
